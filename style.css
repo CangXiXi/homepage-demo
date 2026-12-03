@@ -280,23 +280,6 @@ table.pubcnt td.pub-venue {
     border-bottom: 1px solid #000080;
 }
 
-/* Footer */
-footer.page-footer {
-    margin-top: 44px;
-    padding-top: 12px;
-    border-top: 1px solid #d0d0d0;
-    font-size: 0.85rem;
-    color: #777777;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-footer.page-footer a {
-    color: #607da8;
-}
-
 /* Responsive layout for tablets and mobile phones */
 @media (max-width: 720px) {
     .nav-inner {
