@@ -1,0 +1,5 @@
+# Ignore local unrelated image assets
+qh.jpg
+qh_blank.jpg
+qh_edited.png
+.DS_Store
